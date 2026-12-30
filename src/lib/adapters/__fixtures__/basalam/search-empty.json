@@ -1,0 +1,21 @@
+{
+ "_note": "LIVE capture 2026-12-30, nonsense query",
+ "meta": {
+  "took": 2,
+  "count": 0,
+  "algorithm": "elastic_search",
+  "experiments": {
+   "new_design_experiment": false,
+   "search_algorithm_v4": false,
+   "search_product_clustering": "disable"
+  },
+  "seo": {
+   "seo_box_text": "",
+   "seo_box_title": "",
+   "seo_description": "",
+   "seo_faq": null,
+   "seo_title": ""
+  }
+ },
+ "products": []
+}

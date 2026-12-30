@@ -1,0 +1,570 @@
+{
+ "results": [
+  {
+   "badges": [],
+   "discount_info": [],
+   "random_key": "c74a6ae8-b7fd-4a12-8464-01362144460d",
+   "name1": "هدفون بلوتوثی انکر Soundcore R50i مدل A3949",
+   "name1_max_lines": 3,
+   "name2": "Anker Soundcore R50i A3949",
+   "more_info_url": "https://api.torob.com/v4/base-product/details/?source=next_desktop&discover_method=search&_bt__experiment=ags10__b&suid=01a2c6ba75777301a794c1028f66acb0&search_id=01a2c6ba75777301a794c1028f66acb0&cities=&province=&init_suid=01a2c6ba75777301a794c1028f66acb0&algorithm=result_adv&prk=c74a6ae8-b7fd-4a12-8464-01362144460d&ad=01a2c6ba7d8c70dfa6a4f185345253fd&rank=0",
+   "web_client_absolute_url": "/p/c74a6ae8-b7fd-4a12-8464-01362144460d/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB%DB%8C-%D8%A7%D9%86%DA%A9%D8%B1-soundcore-r50i-%D9%85%D8%AF%D9%84-a3949/",
+   "price": 4534600,
+   "price_prefix": "cheapest",
+   "price_text": "از ۴٫۵۳۴٫۶۰۰ تومان",
+   "price_text_mode": "active",
+   "shop_text": "در ۳۲۴ فروشگاه",
+   "stock_status": "",
+   "delivery_city_name": null,
+   "delivery_city_flag": null,
+   "is_adv": true,
+   "similar_api": "https://api.torob.com/v4/base-product/similar-base-product/?source=next_desktop&prk=c74a6ae8-b7fd-4a12-8464-01362144460d&limit=24&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "media_search": "https://api.torob.com/v4/base-product/search-by-image/?source=next_desktop&prk=c74a6ae8-b7fd-4a12-8464-01362144460d&discover_method=search_image_base&prev_uid=01a2c6ba75777301a794c1028f66acb0&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "card_type": "default",
+   "estimated_sell": "",
+   "media_urls": [
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/b5/b5/b5b5y0fAsWUXVVze.avif"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/GQ/bU/GQbUdZE6oTV7KKsP.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/Fv/bI/FvbIyjD48LbNoGsf.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/Bb/yd/Bbyd-aWrwl1mcB58.webp"
+    }
+   ],
+   "image_url": "https://image.torob.com/base/images/b5/b5/b5b5y0fAsWUXVVze.avif",
+   "image_count": 4,
+   "direct_cta": null,
+   "has_nearby_shop": false,
+   "has_wiki": true,
+   "has_variant": true,
+   "is_authentic": true
+  },
+  {
+   "badges": [],
+   "discount_info": [],
+   "random_key": "c74a6ae8-b7fd-4a12-8464-01362144460d",
+   "name1": "هدفون بلوتوثی انکر Soundcore R50i مدل A3949",
+   "name1_max_lines": 3,
+   "name2": "Anker Soundcore R50i A3949",
+   "more_info_url": "https://api.torob.com/v4/base-product/details/?source=next_desktop&discover_method=search&_bt__experiment=ags10__b&suid=01a2c6ba75777301a794c1028f66acb0&search_id=01a2c6ba75777301a794c1028f66acb0&cities=&province=&init_suid=01a2c6ba75777301a794c1028f66acb0&algorithm=authentic_injection&prk=c74a6ae8-b7fd-4a12-8464-01362144460d&rank=1",
+   "web_client_absolute_url": "/p/c74a6ae8-b7fd-4a12-8464-01362144460d/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB%DB%8C-%D8%A7%D9%86%DA%A9%D8%B1-soundcore-r50i-%D9%85%D8%AF%D9%84-a3949/",
+   "price": 4534600,
+   "price_prefix": "cheapest",
+   "price_text": "از ۴٫۵۳۴٫۶۰۰ تومان",
+   "price_text_mode": "active",
+   "shop_text": "در ۳۲۴ فروشگاه",
+   "stock_status": "",
+   "delivery_city_name": null,
+   "delivery_city_flag": null,
+   "is_adv": false,
+   "similar_api": "https://api.torob.com/v4/base-product/similar-base-product/?source=next_desktop&prk=c74a6ae8-b7fd-4a12-8464-01362144460d&limit=24&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "media_search": "https://api.torob.com/v4/base-product/search-by-image/?source=next_desktop&prk=c74a6ae8-b7fd-4a12-8464-01362144460d&discover_method=search_image_base&prev_uid=01a2c6ba75777301a794c1028f66acb0&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "card_type": "default",
+   "estimated_sell": "",
+   "media_urls": [
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/b5/b5/b5b5y0fAsWUXVVze.avif"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/GQ/bU/GQbUdZE6oTV7KKsP.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/Fv/bI/FvbIyjD48LbNoGsf.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/Bb/yd/Bbyd-aWrwl1mcB58.webp"
+    }
+   ],
+   "image_url": "https://image.torob.com/base/images/b5/b5/b5b5y0fAsWUXVVze.avif",
+   "image_count": 4,
+   "direct_cta": null,
+   "has_nearby_shop": false,
+   "has_wiki": true,
+   "has_variant": true,
+   "is_authentic": true
+  },
+  {
+   "badges": [],
+   "discount_info": [],
+   "random_key": "48a419c9-02f0-4312-9b03-433b9fe6f0d3",
+   "name1": "هدفون بلوتوثی انکر Soundcore R50i مدل A3949",
+   "name1_max_lines": 3,
+   "name2": "Anker Soundcore R50i A3949",
+   "more_info_url": "https://api.torob.com/v4/base-product/details/?source=next_desktop&discover_method=search&_bt__experiment=ags10__b&suid=01a2c6ba75777301a794c1028f66acb0&search_id=01a2c6ba75777301a794c1028f66acb0&cities=&province=&init_suid=01a2c6ba75777301a794c1028f66acb0&algorithm=agentic_search&prk=48a419c9-02f0-4312-9b03-433b9fe6f0d3&rank=2",
+   "web_client_absolute_url": "/p/48a419c9-02f0-4312-9b03-433b9fe6f0d3/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB%DB%8C-%D8%A7%D9%86%DA%A9%D8%B1-soundcore-r50i-%D9%85%D8%AF%D9%84-a3949/",
+   "price": 1090000,
+   "price_prefix": "cheapest",
+   "price_text": "از ۱٫۰۹۰٫۰۰۰ تومان",
+   "price_text_mode": "active",
+   "shop_text": "در ۹۸۷ فروشگاه",
+   "stock_status": "",
+   "delivery_city_name": null,
+   "delivery_city_flag": null,
+   "is_adv": false,
+   "similar_api": "https://api.torob.com/v4/base-product/similar-base-product/?source=next_desktop&prk=48a419c9-02f0-4312-9b03-433b9fe6f0d3&limit=24&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "media_search": "https://api.torob.com/v4/base-product/search-by-image/?source=next_desktop&prk=48a419c9-02f0-4312-9b03-433b9fe6f0d3&discover_method=search_image_base&prev_uid=01a2c6ba75777301a794c1028f66acb0&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "card_type": "default",
+   "estimated_sell": "",
+   "media_urls": [
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/ty/8H/ty8H-TaM2P1Afx4K.avif"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/7a/VM/7aVM9mhyKCdXBSHB.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/mV/pN/mVpN228Muje4ACpS.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/Ju/ij/JuijbcVH258e1f6U.webp"
+    }
+   ],
+   "image_url": "https://image.torob.com/base/images/ty/8H/ty8H-TaM2P1Afx4K.avif",
+   "image_count": 4,
+   "direct_cta": null,
+   "has_nearby_shop": false,
+   "has_wiki": false,
+   "has_variant": true,
+   "is_authentic": false
+  },
+  {
+   "badges": [],
+   "discount_info": [],
+   "random_key": "4b4c9094-aaa4-4ec8-b80a-435987ea4b5b",
+   "name1": "هدفون بی سیم اپل مدل ایرپاد پرو",
+   "name1_max_lines": 3,
+   "name2": "Apple AirPods Pro Wireless Headphones",
+   "more_info_url": "https://api.torob.com/v4/base-product/details/?source=next_desktop&discover_method=search&_bt__experiment=ags10__b&suid=01a2c6ba75777301a794c1028f66acb0&search_id=01a2c6ba75777301a794c1028f66acb0&cities=&province=&init_suid=01a2c6ba75777301a794c1028f66acb0&algorithm=authentic_injection&prk=4b4c9094-aaa4-4ec8-b80a-435987ea4b5b&rank=3",
+   "web_client_absolute_url": "/p/4b4c9094-aaa4-4ec8-b80a-435987ea4b5b/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%DB%8C-%D8%B3%DB%8C%D9%85-%D8%A7%D9%BE%D9%84-%D9%85%D8%AF%D9%84-%D8%A7%DB%8C%D8%B1%D9%BE%D8%A7%D8%AF-%D9%BE%D8%B1%D9%88/",
+   "price": 33990000,
+   "price_prefix": "cheapest",
+   "price_text": "از ۳۳٫۹۹۰٫۰۰۰ تومان",
+   "price_text_mode": "active",
+   "shop_text": "در ۵ فروشگاه",
+   "stock_status": "",
+   "delivery_city_name": null,
+   "delivery_city_flag": null,
+   "is_adv": false,
+   "similar_api": "https://api.torob.com/v4/base-product/similar-base-product/?source=next_desktop&prk=4b4c9094-aaa4-4ec8-b80a-435987ea4b5b&limit=24&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "media_search": "https://api.torob.com/v4/base-product/search-by-image/?source=next_desktop&prk=4b4c9094-aaa4-4ec8-b80a-435987ea4b5b&discover_method=search_image_base&prev_uid=01a2c6ba75777301a794c1028f66acb0&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "card_type": "default",
+   "estimated_sell": "",
+   "media_urls": [
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/4o/S5/4oS5URVG2Q8y1nUb.jpg"
+    }
+   ],
+   "image_url": "https://image.torob.com/base/images/4o/S5/4oS5URVG2Q8y1nUb.jpg",
+   "image_count": 1,
+   "direct_cta": null,
+   "has_nearby_shop": false,
+   "has_wiki": true,
+   "has_variant": true,
+   "is_authentic": true
+  },
+  {
+   "badges": [],
+   "discount_info": [],
+   "random_key": "42b48a86-7190-4f68-8830-d82cbd07ff06",
+   "name1": "هدفون بی سیم اپل مدل ایرپاد پرو",
+   "name1_max_lines": 3,
+   "name2": "Apple AirPods Pro Wireless Headphones",
+   "more_info_url": "https://api.torob.com/v4/base-product/details/?source=next_desktop&discover_method=search&_bt__experiment=ags10__b&suid=01a2c6ba75777301a794c1028f66acb0&search_id=01a2c6ba75777301a794c1028f66acb0&cities=&province=&init_suid=01a2c6ba75777301a794c1028f66acb0&algorithm=agentic_search&prk=42b48a86-7190-4f68-8830-d82cbd07ff06&rank=4",
+   "web_client_absolute_url": "/p/42b48a86-7190-4f68-8830-d82cbd07ff06/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%DB%8C-%D8%B3%DB%8C%D9%85-%D8%A7%D9%BE%D9%84-%D9%85%D8%AF%D9%84-%D8%A7%DB%8C%D8%B1%D9%BE%D8%A7%D8%AF-%D9%BE%D8%B1%D9%88/",
+   "price": 298000,
+   "price_prefix": "cheapest",
+   "price_text": "از ۲۹۸٫۰۰۰ تومان",
+   "price_text_mode": "active",
+   "shop_text": "در ۱۸۹ فروشگاه",
+   "stock_status": "",
+   "delivery_city_name": null,
+   "delivery_city_flag": null,
+   "is_adv": false,
+   "similar_api": "https://api.torob.com/v4/base-product/similar-base-product/?source=next_desktop&prk=42b48a86-7190-4f68-8830-d82cbd07ff06&limit=24&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "media_search": "https://api.torob.com/v4/base-product/search-by-image/?source=next_desktop&prk=42b48a86-7190-4f68-8830-d82cbd07ff06&discover_method=search_image_base&prev_uid=01a2c6ba75777301a794c1028f66acb0&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "card_type": "default",
+   "estimated_sell": "",
+   "media_urls": [
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/ai/5H/ai5HcDWA8aD3EJXH.jpg"
+    }
+   ],
+   "image_url": "https://image.torob.com/base/images/ai/5H/ai5HcDWA8aD3EJXH.jpg",
+   "image_count": 1,
+   "direct_cta": null,
+   "has_nearby_shop": false,
+   "has_wiki": true,
+   "has_variant": true,
+   "is_authentic": false
+  },
+  {
+   "badges": [],
+   "discount_info": [],
+   "random_key": "5cc47f91-f279-4732-99db-7c6056899aa1",
+   "name1": "هندزفری بلوتوثی مدل Ultrapods Pro",
+   "name1_max_lines": 3,
+   "name2": "handsfree Bluetooth model UltraPods Pro",
+   "more_info_url": "https://api.torob.com/v4/base-product/details/?source=next_desktop&discover_method=search&_bt__experiment=ags10__b&suid=01a2c6ba75777301a794c1028f66acb0&search_id=01a2c6ba75777301a794c1028f66acb0&cities=&province=&init_suid=01a2c6ba75777301a794c1028f66acb0&algorithm=agentic_search&prk=5cc47f91-f279-4732-99db-7c6056899aa1&rank=5",
+   "web_client_absolute_url": "/p/5cc47f91-f279-4732-99db-7c6056899aa1/%D9%87%D9%86%D8%AF%D8%B2%D9%81%D8%B1%DB%8C-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB%DB%8C-%D9%85%D8%AF%D9%84-ultrapods-pro/",
+   "price": 490000,
+   "price_prefix": "cheapest",
+   "price_text": "از ۴۹۰٫۰۰۰ تومان",
+   "price_text_mode": "active",
+   "shop_text": "در ۱۰۳ فروشگاه",
+   "stock_status": "",
+   "delivery_city_name": null,
+   "delivery_city_flag": null,
+   "is_adv": false,
+   "similar_api": "https://api.torob.com/v4/base-product/similar-base-product/?source=next_desktop&prk=5cc47f91-f279-4732-99db-7c6056899aa1&limit=24&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "media_search": "https://api.torob.com/v4/base-product/search-by-image/?source=next_desktop&prk=5cc47f91-f279-4732-99db-7c6056899aa1&discover_method=search_image_base&prev_uid=01a2c6ba75777301a794c1028f66acb0&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "card_type": "default",
+   "estimated_sell": "",
+   "media_urls": [
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/JP/R4/JPR4iDvKZ-03asZx.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/6g/vs/6gvssAoAXuQolQP4.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/I5/zV/I5zVSUC8iB9Q-RsQ.jpg"
+    }
+   ],
+   "image_url": "https://image.torob.com/base/images/JP/R4/JPR4iDvKZ-03asZx.jpg",
+   "image_count": 3,
+   "direct_cta": null,
+   "has_nearby_shop": false,
+   "has_wiki": true,
+   "has_variant": false,
+   "is_authentic": false
+  },
+  {
+   "badges": [],
+   "discount_info": [],
+   "random_key": "055848fc-529b-487a-ac47-9221322c3344",
+   "name1": "هدفون بی سیم مدل P47",
+   "name1_max_lines": 3,
+   "name2": "P47 Wireless Headphone",
+   "more_info_url": "https://api.torob.com/v4/base-product/details/?source=next_desktop&discover_method=search&_bt__experiment=ags10__b&suid=01a2c6ba75777301a794c1028f66acb0&search_id=01a2c6ba75777301a794c1028f66acb0&cities=&province=&init_suid=01a2c6ba75777301a794c1028f66acb0&algorithm=agentic_search&prk=055848fc-529b-487a-ac47-9221322c3344&rank=6",
+   "web_client_absolute_url": "/p/055848fc-529b-487a-ac47-9221322c3344/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%DB%8C-%D8%B3%DB%8C%D9%85-%D9%85%D8%AF%D9%84-p47/",
+   "price": 319000,
+   "price_prefix": "cheapest",
+   "price_text": "از ۳۱۹٫۰۰۰ تومان",
+   "price_text_mode": "active",
+   "shop_text": "در ۴۲۳ فروشگاه",
+   "stock_status": "",
+   "delivery_city_name": null,
+   "delivery_city_flag": null,
+   "is_adv": false,
+   "similar_api": "https://api.torob.com/v4/base-product/similar-base-product/?source=next_desktop&prk=055848fc-529b-487a-ac47-9221322c3344&limit=24&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "media_search": "https://api.torob.com/v4/base-product/search-by-image/?source=next_desktop&prk=055848fc-529b-487a-ac47-9221322c3344&discover_method=search_image_base&prev_uid=01a2c6ba75777301a794c1028f66acb0&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "card_type": "default",
+   "estimated_sell": "",
+   "media_urls": [
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/5t/3f/5t3fQGdSy_fFHag6.webp"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/gO/1X/gO1XUVhZKKzQrdpV.webp"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/bF/le/bFleWITBU_nTXjS4.webp"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/5h/kJ/5hkJDT_31V4SKa9t.webp"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/c5/D0/c5D0JHG351M5rKtQ.webp"
+    }
+   ],
+   "image_url": "https://image.torob.com/base/images/5t/3f/5t3fQGdSy_fFHag6.webp",
+   "image_count": 5,
+   "direct_cta": null,
+   "has_nearby_shop": false,
+   "has_wiki": true,
+   "has_variant": false,
+   "is_authentic": false
+  },
+  {
+   "badges": [],
+   "discount_info": [],
+   "random_key": "f79456c1-7bca-410a-bcbe-fb1e537b518d",
+   "name1": "هدفون بی سیم مدل Airpods UltraPods Max",
+   "name1_max_lines": 3,
+   "name2": "Airpods UltraPods Max Wireless Headphone",
+   "more_info_url": "https://api.torob.com/v4/base-product/details/?source=next_desktop&discover_method=search&_bt__experiment=ags10__b&suid=01a2c6ba75777301a794c1028f66acb0&search_id=01a2c6ba75777301a794c1028f66acb0&cities=&province=&init_suid=01a2c6ba75777301a794c1028f66acb0&algorithm=agentic_search&prk=f79456c1-7bca-410a-bcbe-fb1e537b518d&rank=7",
+   "web_client_absolute_url": "/p/f79456c1-7bca-410a-bcbe-fb1e537b518d/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%DB%8C-%D8%B3%DB%8C%D9%85-%D9%85%D8%AF%D9%84-airpods-ultrapods-max/",
+   "price": 395000,
+   "price_prefix": "cheapest",
+   "price_text": "از ۳۹۵٫۰۰۰ تومان",
+   "price_text_mode": "active",
+   "shop_text": "در ۱۹۵ فروشگاه",
+   "stock_status": "",
+   "delivery_city_name": null,
+   "delivery_city_flag": null,
+   "is_adv": false,
+   "similar_api": "https://api.torob.com/v4/base-product/similar-base-product/?source=next_desktop&prk=f79456c1-7bca-410a-bcbe-fb1e537b518d&limit=24&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "media_search": "https://api.torob.com/v4/base-product/search-by-image/?source=next_desktop&prk=f79456c1-7bca-410a-bcbe-fb1e537b518d&discover_method=search_image_base&prev_uid=01a2c6ba75777301a794c1028f66acb0&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "card_type": "default",
+   "estimated_sell": "",
+   "media_urls": [
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/20/of/20ofijfxEvPqXOFQ.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/0m/yf/0myff1TU_hTXVOdD.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/t1/G9/t1G9D1isdsL9GUoc.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/7n/Iw/7nIwQEwA3v_uwehp.jpg"
+    }
+   ],
+   "image_url": "https://image.torob.com/base/images/20/of/20ofijfxEvPqXOFQ.jpg",
+   "image_count": 4,
+   "direct_cta": null,
+   "has_nearby_shop": false,
+   "has_wiki": false,
+   "has_variant": false,
+   "is_authentic": false
+  },
+  {
+   "badges": [],
+   "discount_info": [],
+   "random_key": "34b2f221-c253-4aea-a2fd-cfd18df0839c",
+   "name1": "هدفون بی سیم M90 Pro",
+   "name1_max_lines": 3,
+   "name2": "M90 Pro Wireless Headphone",
+   "more_info_url": "https://api.torob.com/v4/base-product/details/?source=next_desktop&discover_method=search&_bt__experiment=ags10__b&suid=01a2c6ba75777301a794c1028f66acb0&search_id=01a2c6ba75777301a794c1028f66acb0&cities=&province=&init_suid=01a2c6ba75777301a794c1028f66acb0&algorithm=agentic_search&prk=34b2f221-c253-4aea-a2fd-cfd18df0839c&rank=8",
+   "web_client_absolute_url": "/p/34b2f221-c253-4aea-a2fd-cfd18df0839c/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%DB%8C-%D8%B3%DB%8C%D9%85-m90-pro/",
+   "price": 685000,
+   "price_prefix": "cheapest",
+   "price_text": "از ۶۸۵٫۰۰۰ تومان",
+   "price_text_mode": "active",
+   "shop_text": "در ۴۳ فروشگاه",
+   "stock_status": "",
+   "delivery_city_name": null,
+   "delivery_city_flag": null,
+   "is_adv": false,
+   "similar_api": "https://api.torob.com/v4/base-product/similar-base-product/?source=next_desktop&prk=34b2f221-c253-4aea-a2fd-cfd18df0839c&limit=24&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "media_search": "https://api.torob.com/v4/base-product/search-by-image/?source=next_desktop&prk=34b2f221-c253-4aea-a2fd-cfd18df0839c&discover_method=search_image_base&prev_uid=01a2c6ba75777301a794c1028f66acb0&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "card_type": "default",
+   "estimated_sell": "",
+   "media_urls": [
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/vT/kp/vTkp45O-HbquL-tP.jpg"
+    }
+   ],
+   "image_url": "https://image.torob.com/base/images/vT/kp/vTkp45O-HbquL-tP.jpg",
+   "image_count": 1,
+   "direct_cta": null,
+   "has_nearby_shop": false,
+   "has_wiki": true,
+   "has_variant": false,
+   "is_authentic": false
+  },
+  {
+   "badges": [],
+   "discount_info": [],
+   "random_key": "5d585907-af04-4808-934c-7b270b102499",
+   "name1": "هدفون بیسیم  مدل ایرپاد پرو 2 ENC LCD",
+   "name1_max_lines": 3,
+   "name2": "Airpod PRO 2 ENC LCD Wireless Headphone",
+   "more_info_url": "https://api.torob.com/v4/base-product/details/?source=next_desktop&discover_method=search&_bt__experiment=ags10__b&suid=01a2c6ba75777301a794c1028f66acb0&search_id=01a2c6ba75777301a794c1028f66acb0&cities=&province=&init_suid=01a2c6ba75777301a794c1028f66acb0&algorithm=agentic_search&prk=5d585907-af04-4808-934c-7b270b102499&rank=9",
+   "web_client_absolute_url": "/p/5d585907-af04-4808-934c-7b270b102499/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%DB%8C%D8%B3%DB%8C%D9%85-%D9%85%D8%AF%D9%84-%D8%A7%DB%8C%D8%B1%D9%BE%D8%A7%D8%AF-%D9%BE%D8%B1%D9%88-2-enc-lcd/",
+   "price": 811750,
+   "price_prefix": "cheapest",
+   "price_text": "از ۸۱۱٫۷۵۰ تومان",
+   "price_text_mode": "active",
+   "shop_text": "در ۴۱ فروشگاه",
+   "stock_status": "",
+   "delivery_city_name": null,
+   "delivery_city_flag": null,
+   "is_adv": false,
+   "similar_api": "https://api.torob.com/v4/base-product/similar-base-product/?source=next_desktop&prk=5d585907-af04-4808-934c-7b270b102499&limit=24&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "media_search": "https://api.torob.com/v4/base-product/search-by-image/?source=next_desktop&prk=5d585907-af04-4808-934c-7b270b102499&discover_method=search_image_base&prev_uid=01a2c6ba75777301a794c1028f66acb0&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "card_type": "default",
+   "estimated_sell": "",
+   "media_urls": [
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/wj/gQ/wjgQFlSNFPfGayD1.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/8g/Jl/8gJltH8V8UA1Ktn4.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/k1/3w/k13wnl9BbL0jlwFb.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/Mj/iB/MjiBK6LPNNIxwR_7.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/RO/Fb/ROFb67BlMbjAlHx0.jpg"
+    }
+   ],
+   "image_url": "https://image.torob.com/base/images/wj/gQ/wjgQFlSNFPfGayD1.jpg",
+   "image_count": 5,
+   "direct_cta": null,
+   "has_nearby_shop": false,
+   "has_wiki": true,
+   "has_variant": false,
+   "is_authentic": false
+  },
+  {
+   "badges": [],
+   "discount_info": [],
+   "random_key": "f8d6c955-6c67-4d47-816f-ea7c11cab5cd",
+   "name1": "هدفون بی سیم P47M",
+   "name1_max_lines": 3,
+   "name2": "CATear P47M Wireless Headphone",
+   "more_info_url": "https://api.torob.com/v4/base-product/details/?source=next_desktop&discover_method=search&_bt__experiment=ags10__b&suid=01a2c6ba75777301a794c1028f66acb0&search_id=01a2c6ba75777301a794c1028f66acb0&cities=&province=&init_suid=01a2c6ba75777301a794c1028f66acb0&algorithm=result_adv&prk=f8d6c955-6c67-4d47-816f-ea7c11cab5cd&ad=01a2c6ba7d8e776384d2f95efafaa814&rank=10",
+   "web_client_absolute_url": "/p/f8d6c955-6c67-4d47-816f-ea7c11cab5cd/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%DB%8C-%D8%B3%DB%8C%D9%85-p47m/",
+   "price": 847000,
+   "price_prefix": "cheapest",
+   "price_text": "از ۸۴۷٫۰۰۰ تومان",
+   "price_text_mode": "active",
+   "shop_text": "در ۷۸ فروشگاه",
+   "stock_status": "",
+   "delivery_city_name": null,
+   "delivery_city_flag": null,
+   "is_adv": true,
+   "similar_api": "https://api.torob.com/v4/base-product/similar-base-product/?source=next_desktop&prk=f8d6c955-6c67-4d47-816f-ea7c11cab5cd&limit=24&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "media_search": "https://api.torob.com/v4/base-product/search-by-image/?source=next_desktop&prk=f8d6c955-6c67-4d47-816f-ea7c11cab5cd&discover_method=search_image_base&prev_uid=01a2c6ba75777301a794c1028f66acb0&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "card_type": "default",
+   "estimated_sell": "",
+   "media_urls": [
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/3K/Tb/3KTbxX_v7yUlygoe.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/xU/Fz/xUFzWH_-l0Jp0dkY.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/-p/B5/-pB5dmQFbOXoATVN.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/RK/wm/RKwmiQMwIdm6tQl3.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/vQ/ej/vQejuKSg0DiLeNXE.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/Tv/jb/Tvjbs8RpRQsiJ0PU.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/ge/Oe/geOehy3YUcxJ5Pa3.jpg"
+    }
+   ],
+   "image_url": "https://image.torob.com/base/images/3K/Tb/3KTbxX_v7yUlygoe.jpg",
+   "image_count": 7,
+   "direct_cta": null,
+   "has_nearby_shop": false,
+   "has_wiki": true,
+   "has_variant": false,
+   "is_authentic": false
+  },
+  {
+   "badges": [],
+   "discount_info": [],
+   "random_key": "34601831-9a90-4bcb-9326-9ed596e0b79c",
+   "name1": "هدفن بی سیم دامیکس  M25",
+   "name1_max_lines": 3,
+   "name2": "Damix M25 Wireless Headphone",
+   "more_info_url": "https://api.torob.com/v4/base-product/details/?source=next_desktop&discover_method=search&_bt__experiment=ags10__b&suid=01a2c6ba75777301a794c1028f66acb0&search_id=01a2c6ba75777301a794c1028f66acb0&cities=&province=&init_suid=01a2c6ba75777301a794c1028f66acb0&algorithm=agentic_search&prk=34601831-9a90-4bcb-9326-9ed596e0b79c&rank=11",
+   "web_client_absolute_url": "/p/34601831-9a90-4bcb-9326-9ed596e0b79c/%D9%87%D8%AF%D9%81%D9%86-%D8%A8%DB%8C-%D8%B3%DB%8C%D9%85-%D8%AF%D8%A7%D9%85%DB%8C%DA%A9%D8%B3-m25/",
+   "price": 671973,
+   "price_prefix": "cheapest",
+   "price_text": "از ۶۷۱٫۹۷۳ تومان",
+   "price_text_mode": "active",
+   "shop_text": "در ۳۹ فروشگاه",
+   "stock_status": "",
+   "delivery_city_name": null,
+   "delivery_city_flag": null,
+   "is_adv": false,
+   "similar_api": "https://api.torob.com/v4/base-product/similar-base-product/?source=next_desktop&prk=34601831-9a90-4bcb-9326-9ed596e0b79c&limit=24&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "media_search": "https://api.torob.com/v4/base-product/search-by-image/?source=next_desktop&prk=34601831-9a90-4bcb-9326-9ed596e0b79c&discover_method=search_image_base&prev_uid=01a2c6ba75777301a794c1028f66acb0&init_suid=01a2c6ba75777301a794c1028f66acb0",
+   "card_type": "default",
+   "estimated_sell": "",
+   "media_urls": [
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/Nk/kf/NkkfTaCj3uu45uo0.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/vu/B6/vuB6t5ZD8dGkWMj_.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/Ab/KU/AbKUe-wmj3HfvyWt.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/rD/7z/rD7zYsJMl9WJ_ouV.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/YO/l3/YOl3Undk4uOF0n5I.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://image.torob.com/base/images/ip/HE/ipHEJe5_d9RXrQpQ.jpg"
+    }
+   ],
+   "image_url": "https://image.torob.com/base/images/Nk/kf/NkkfTaCj3uu45uo0.jpg",
+   "image_count": 6,
+   "direct_cta": null,
+   "has_nearby_shop": false,
+   "has_wiki": true,
+   "has_variant": false,
+   "is_authentic": false
+  }
+ ],
+ "count": 1200,
+ "next": "https://api.torob.com/v4/base-product/search/?q=%D9%87%D8%AF%D9%81%D9%88%D9%86+%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB%DB%8C&page=1&size=10&sort=popularity&source=next_desktop&rank_offset=12&_bt__experiment=ags10__b&suid=01a2c6ba75777301a794c1028f66acb0&init_suid=01a2c6ba75777301a794c1028f66acb0"
+}

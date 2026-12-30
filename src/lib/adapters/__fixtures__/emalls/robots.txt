@@ -1,0 +1,62 @@
+User-agent: *
+Disallow: /content/2022/js/bot-block
+Disallow: /swservice/
+Disallow: /*~skey~
+Disallow: /*?*utm_
+Disallow: /نمودار~productid~
+Disallow: /*~exid~*
+Disallow: /Offers/
+
+Allow: /*.css$
+Allow: /*.js$
+
+Sitemap: https://emalls.ir/main-sitemap.xml
+
+# Allowed AI search & user-citation bots
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Perplexity-User
+Allow: /
+Disallow: /swservice/
+Disallow: /*~skey~
+Disallow: /*?*utm_
+Disallow: /نمودار~productid~
+Disallow: /*~exid~*
+Disallow: /Offers/
+
+# Rate-limited AI index crawler
+User-agent: PerplexityBot
+Crawl-delay: 2
+Disallow: /swservice/
+Disallow: /*~skey~
+Disallow: /*?*utm_
+Disallow: /نمودار~productid~
+Disallow: /*~exid~*
+Disallow: /Offers/
+
+# Blocked Chinese search spiders & bulk AI training/dataset scrapers
+User-agent: Baiduspider
+User-agent: Baiduspider-render
+User-agent: Bytespider
+User-agent: PetalBot
+User-agent: Sogou web spider
+User-agent: YisouSpider
+User-agent: 360Spider
+User-agent: HaosouSpider
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: Meta-ExternalFetcher
+User-agent: FacebookBot
+User-agent: Amazonbot
+User-agent: ExaSearchBot
+User-agent: Diffbot
+User-agent: ImagesiftBot
+User-agent: omgili
+User-agent: cohere-training-data-crawler
+User-agent: AI2Bot
+Disallow: /

@@ -1,0 +1,47 @@
+{
+  "_fixture_note": "RECONSTRUCTED, not captured live (api.digikala.com geo/bot-blocks the US sandbox). Shape follows open-source clients of GET https://api.digikala.com/v1/search/?q=...&page=1 (e.g. github.com/rezashahnazar/digikala-mcp-server main.py, codematetv Digikala scraper): data.products[].{id,title_fa,title_en,status,url.uri,images.main.url[],rating.{rate 0-100,count},default_variant.{price.{selling_price,rrp_price,discount_percent} in RIAL, seller.title}}. Out-of-stock products carry default_variant as an empty array. Values are illustrative.",
+  "status": 200,
+  "data": {
+    "products": [
+      {
+        "id": 14527823,
+        "title_fa": "گوشی موبایل سامسونگ مدل Galaxy A55 دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - ویتنام",
+        "title_en": "Samsung Galaxy A55 Dual SIM 256GB And 8GB RAM Mobile Phone - Vietnam",
+        "status": "marketable",
+        "url": { "base": null, "uri": "/product/dkp-14527823/گوشی-موبایل-سامسونگ-مدل-galaxy-a55/" },
+        "images": { "main": { "storage_ids": [], "url": ["https://dkstatics-public.digikala.com/digikala-products/a55-main.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80"], "thumbnail_url": null, "temporary_id": null } },
+        "rating": { "rate": 86, "count": 1243 },
+        "default_variant": {
+          "id": 66001122,
+          "seller": { "id": 69, "title": "دیجی‌کالا", "code": "AAAAA", "url": "/seller/5a6vp/", "rating": { "total_rate": 88, "total_count": 50000 } },
+          "price": { "selling_price": 239990000, "rrp_price": 259990000, "order_limit": 1, "is_incredible": false, "is_promotion": false, "discount_percent": 8 }
+        }
+      },
+      {
+        "id": 14527900,
+        "title_fa": "گوشی موبایل سامسونگ مدل Galaxy A55 دو سیم کارت ظرفیت 128 گیگابایت و رم 8 گیگابایت",
+        "title_en": "Samsung Galaxy A55 Dual SIM 128GB And 8GB RAM Mobile Phone",
+        "status": "marketable",
+        "url": { "base": null, "uri": "/product/dkp-14527900/گوشی-موبایل-سامسونگ-مدل-galaxy-a55-128/" },
+        "images": { "main": { "url": ["https://dkstatics-public.digikala.com/digikala-products/a55-128.jpg"] } },
+        "rating": { "rate": 0, "count": 3 },
+        "default_variant": {
+          "id": 66001200,
+          "seller": { "id": 1234567, "title": "موبایل آرین", "code": "BCDEF" },
+          "price": { "selling_price": 215000000, "rrp_price": 215000000, "discount_percent": 0 }
+        }
+      },
+      {
+        "id": 14528000,
+        "title_fa": "قاب گوشی سامسونگ Galaxy A55 مدل سیلیکونی",
+        "title_en": "",
+        "status": "out_of_stock",
+        "url": { "base": null, "uri": "/product/dkp-14528000/قاب-گوشی-a55/" },
+        "images": { "main": { "url": ["https://dkstatics-public.digikala.com/digikala-products/case.jpg"] } },
+        "rating": { "rate": 70, "count": 40 },
+        "default_variant": []
+      }
+    ],
+    "pager": { "current_page": 1, "total_pages": 12, "total_items": 230 }
+  }
+}

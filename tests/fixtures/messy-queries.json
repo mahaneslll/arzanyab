@@ -1,0 +1,727 @@
+{
+ "$comment": "Messy Iranian shopping queries for scripts/eval-queries.ts. expectedTokens: every entry must appear in one query string (corrected or a variant); 'a|b' = either form. wrong_layout inputs generated from the ISIRI 9147 / Windows 'Persian (Standard)' map (https://kbdlayout.info/00050429); 'intended' is the Persian the user meant.",
+ "queries": [
+  {
+   "input": "سامسونک a55",
+   "kind": "typo",
+   "expectedTokens": [
+    "سامسونگ",
+    "a55"
+   ],
+   "mustNotContain": [
+    "a54"
+   ]
+  },
+  {
+   "input": "گوشی شیامی",
+   "kind": "typo",
+   "expectedTokens": [
+    "گوشی",
+    "شیائومی"
+   ],
+   "mustNotContain": [
+    "سامسونگ"
+   ]
+  },
+  {
+   "input": "ایفن 13",
+   "kind": "typo",
+   "expectedTokens": [
+    "آیفون",
+    "13"
+   ],
+   "mustNotContain": [
+    "14"
+   ]
+  },
+  {
+   "input": "لب تاب ایسوس",
+   "kind": "typo",
+   "expectedTokens": [
+    "لپ تاپ|لپتاپ",
+    "ایسوس"
+   ]
+  },
+  {
+   "input": "یخجال سامسونگ",
+   "kind": "typo",
+   "expectedTokens": [
+    "یخچال",
+    "سامسونگ"
+   ]
+  },
+  {
+   "input": "ماشین لباسشوی ال جی",
+   "kind": "typo",
+   "expectedTokens": [
+    "لباسشویی",
+    "ال جی|lg"
+   ],
+   "mustNotContain": [
+    "ظرفشویی"
+   ]
+  },
+  {
+   "input": "هدفن بی سیم",
+   "kind": "typo",
+   "expectedTokens": [
+    "هدفون",
+    "بی سیم|بیسیم"
+   ]
+  },
+  {
+   "input": "پلی استشن 5",
+   "kind": "typo",
+   "expectedTokens": [
+    "پلی استیشن 5|ps5|playstation 5"
+   ]
+  },
+  {
+   "input": "جاربرقی بوش",
+   "kind": "typo",
+   "expectedTokens": [
+    "جاروبرقی|جارو برقی",
+    "بوش"
+   ]
+  },
+  {
+   "input": "کفش ورزشی نایک",
+   "kind": "typo",
+   "expectedTokens": [
+    "کفش",
+    "ورزشی",
+    "نایکی"
+   ]
+  },
+  {
+   "input": "تلوزیون ال جی 55 اینچ",
+   "kind": "typo",
+   "expectedTokens": [
+    "تلویزیون",
+    "ال جی|lg",
+    "55"
+   ]
+  },
+  {
+   "input": "ارپاد پرو",
+   "kind": "typo",
+   "expectedTokens": [
+    "ایرپاد|airpods",
+    "پرو|pro"
+   ]
+  },
+  {
+   "input": "samsung galaxy s24 ultra",
+   "kind": "english",
+   "expectedTokens": [
+    "سامسونگ",
+    "s24",
+    "اولترا|الترا|ultra"
+   ],
+   "mustNotContain": [
+    "s23"
+   ]
+  },
+  {
+   "input": "iphone 15 pro max",
+   "kind": "english",
+   "expectedTokens": [
+    "آیفون",
+    "15",
+    "پرو|pro",
+    "مکس|max"
+   ],
+   "mustNotContain": [
+    "14"
+   ]
+  },
+  {
+   "input": "xiaomi redmi note 13",
+   "kind": "english",
+   "expectedTokens": [
+    "شیائومی",
+    "ردمی|redmi",
+    "نوت|note",
+    "13"
+   ]
+  },
+  {
+   "input": "asus rog laptop",
+   "kind": "english",
+   "expectedTokens": [
+    "ایسوس",
+    "لپ تاپ|لپتاپ"
+   ]
+  },
+  {
+   "input": "lg refrigerator",
+   "kind": "english",
+   "expectedTokens": [
+    "یخچال",
+    "ال جی|lg"
+   ]
+  },
+  {
+   "input": "sony headphones wh-1000xm5",
+   "kind": "english",
+   "expectedTokens": [
+    "سونی",
+    "هدفون",
+    "1000xm5|wh1000xm5"
+   ]
+  },
+  {
+   "input": "washing machine bosch",
+   "kind": "english",
+   "expectedTokens": [
+    "لباسشویی",
+    "بوش"
+   ],
+   "mustNotContain": [
+    "ظرفشویی"
+   ]
+  },
+  {
+   "input": "logitech gaming mouse",
+   "kind": "english",
+   "expectedTokens": [
+    "ماوس",
+    "لاجیتک|logitech"
+   ]
+  },
+  {
+   "input": "philips air fryer",
+   "kind": "english",
+   "expectedTokens": [
+    "سرخ کن|سرخکن",
+    "فیلیپس"
+   ]
+  },
+  {
+   "input": "nike running shoes",
+   "kind": "english",
+   "expectedTokens": [
+    "کفش",
+    "نایکی"
+   ]
+  },
+  {
+   "input": "gooshi samsung",
+   "kind": "finglish",
+   "expectedTokens": [
+    "گوشی",
+    "سامسونگ"
+   ]
+  },
+  {
+   "input": "goshi xiaomi",
+   "kind": "finglish",
+   "expectedTokens": [
+    "گوشی",
+    "شیائومی"
+   ]
+  },
+  {
+   "input": "lap tap lenovo",
+   "kind": "finglish",
+   "expectedTokens": [
+    "لپ تاپ|لپتاپ",
+    "لنوو"
+   ]
+  },
+  {
+   "input": "yakhchal snowa",
+   "kind": "finglish",
+   "expectedTokens": [
+    "یخچال",
+    "اسنوا"
+   ]
+  },
+  {
+   "input": "hedfon bisim",
+   "kind": "finglish",
+   "expectedTokens": [
+    "هدفون",
+    "بی سیم|بیسیم"
+   ]
+  },
+  {
+   "input": "jaroo barghi",
+   "kind": "finglish",
+   "expectedTokens": [
+    "جاروبرقی|جارو برقی"
+   ]
+  },
+  {
+   "input": "kafsh varzeshi",
+   "kind": "finglish",
+   "expectedTokens": [
+    "کفش",
+    "ورزشی"
+   ]
+  },
+  {
+   "input": "televizion sony",
+   "kind": "finglish",
+   "expectedTokens": [
+    "تلویزیون",
+    "سونی"
+   ]
+  },
+  {
+   "input": "mashin lebasshooyi",
+   "kind": "finglish",
+   "expectedTokens": [
+    "لباسشویی"
+   ],
+   "mustNotContain": [
+    "ظرفشویی"
+   ]
+  },
+  {
+   "input": "sandali gaming",
+   "kind": "finglish",
+   "expectedTokens": [
+    "صندلی",
+    "گیمینگ"
+   ]
+  },
+  {
+   "input": "ghahve saz delonghi",
+   "kind": "finglish",
+   "expectedTokens": [
+    "قهوه ساز|قهوهساز",
+    "دلونگی"
+   ]
+  },
+  {
+   "input": "saat hooshmand",
+   "kind": "finglish",
+   "expectedTokens": [
+    "ساعت",
+    "هوشمند"
+   ]
+  },
+  {
+   "input": "',ad shls,k'",
+   "kind": "wrong_layout",
+   "expectedTokens": [
+    "گوشی",
+    "سامسونگ"
+   ],
+   "intended": "گوشی سامسونگ"
+  },
+  {
+   "input": "gm jhm hds,s",
+   "kind": "wrong_layout",
+   "expectedTokens": [
+    "لپ تاپ|لپتاپ",
+    "ایسوس"
+   ],
+   "intended": "لپ تاپ ایسوس"
+  },
+  {
+   "input": "do]hg shdn fhd shdn",
+   "kind": "wrong_layout",
+   "expectedTokens": [
+    "یخچال",
+    "ساید"
+   ],
+   "intended": "یخچال ساید بای ساید"
+  },
+  {
+   "input": "int,k fd sdl",
+   "kind": "wrong_layout",
+   "expectedTokens": [
+    "هدفون",
+    "بی سیم|بیسیم"
+   ],
+   "intended": "هدفون بی سیم"
+  },
+  {
+   "input": "Hdt,k 13",
+   "kind": "wrong_layout",
+   "expectedTokens": [
+    "آیفون",
+    "13"
+   ],
+   "mustNotContain": [
+    "14"
+   ],
+   "intended": "آیفون 13"
+  },
+  {
+   "input": "mgd hsjdak 5",
+   "kind": "wrong_layout",
+   "expectedTokens": [
+    "پلی استیشن 5|ps5|playstation 5"
+   ],
+   "intended": "پلی استیشن 5"
+  },
+  {
+   "input": "[hv,fvrd",
+   "kind": "wrong_layout",
+   "expectedTokens": [
+    "جاروبرقی|جارو برقی"
+   ],
+   "intended": "جاروبرقی"
+  },
+  {
+   "input": ";ta ckhki",
+   "kind": "wrong_layout",
+   "expectedTokens": [
+    "کفش",
+    "زنانه"
+   ],
+   "mustNotContain": [
+    "مردانه"
+   ],
+   "intended": "کفش زنانه"
+  },
+  {
+   "input": "jg,dcd,k s,kd",
+   "kind": "wrong_layout",
+   "expectedTokens": [
+    "تلویزیون",
+    "سونی"
+   ],
+   "intended": "تلویزیون سونی"
+  },
+  {
+   "input": "lhadk zvta,dd",
+   "kind": "wrong_layout",
+   "expectedTokens": [
+    "ظرفشویی"
+   ],
+   "mustNotContain": [
+    "لباسشویی"
+   ],
+   "intended": "ماشین ظرفشویی"
+  },
+  {
+   "input": "hj, fohv",
+   "kind": "wrong_layout",
+   "expectedTokens": [
+    "اتو",
+    "بخار"
+   ],
+   "intended": "اتو بخار"
+  },
+  {
+   "input": "adhS,ld vnld",
+   "kind": "wrong_layout",
+   "expectedTokens": [
+    "شیائومی",
+    "ردمی|redmi"
+   ],
+   "intended": "شیائومی ردمی"
+  },
+  {
+   "input": "گوشی samsung a55",
+   "kind": "mixed",
+   "expectedTokens": [
+    "گوشی",
+    "سامسونگ",
+    "a55"
+   ],
+   "mustNotContain": [
+    "a54"
+   ]
+  },
+  {
+   "input": "لپتاپ lenovo ideapad",
+   "kind": "mixed",
+   "expectedTokens": [
+    "لپ تاپ|لپتاپ",
+    "لنوو",
+    "ideapad|آیدیاپد"
+   ]
+  },
+  {
+   "input": "هدفون sony",
+   "kind": "mixed",
+   "expectedTokens": [
+    "هدفون",
+    "سونی"
+   ]
+  },
+  {
+   "input": "ps5 slim دیجیتال",
+   "kind": "mixed",
+   "expectedTokens": [
+    "پلی استیشن|ps5",
+    "اسلیم|slim",
+    "دیجیتال"
+   ]
+  },
+  {
+   "input": "iphone ۱۳ پرو",
+   "kind": "mixed",
+   "expectedTokens": [
+    "آیفون",
+    "13",
+    "پرو|pro"
+   ],
+   "mustNotContain": [
+    "14"
+   ]
+  },
+  {
+   "input": "yakhchal ال جی",
+   "kind": "mixed",
+   "expectedTokens": [
+    "یخچال",
+    "ال جی|lg"
+   ]
+  },
+  {
+   "input": "كفش اديداس",
+   "kind": "mixed",
+   "expectedTokens": [
+    "کفش",
+    "آدیداس"
+   ]
+  },
+  {
+   "input": "airpods pro ۲",
+   "kind": "mixed",
+   "expectedTokens": [
+    "ایرپاد|airpods",
+    "پرو|pro",
+    "2"
+   ]
+  },
+  {
+   "input": "مانتو zara",
+   "kind": "mixed",
+   "expectedTokens": [
+    "مانتو",
+    "زارا"
+   ]
+  },
+  {
+   "input": "xbox series x کنسول",
+   "kind": "mixed",
+   "expectedTokens": [
+    "ایکس باکس|xbox",
+    "سری|series",
+    "کنسول"
+   ]
+  },
+  {
+   "input": "لپتاپ گیمینگ",
+   "kind": "spacing",
+   "expectedTokens": [
+    "لپ تاپ|لپتاپ",
+    "گیمینگ"
+   ]
+  },
+  {
+   "input": "گوشیسامسونگ",
+   "kind": "spacing",
+   "expectedTokens": [
+    "گوشی",
+    "سامسونگ"
+   ]
+  },
+  {
+   "input": "  یخچال    فریزر  ",
+   "kind": "spacing",
+   "expectedTokens": [
+    "یخچال",
+    "فریزر"
+   ]
+  },
+  {
+   "input": "ماشین‌لباسشویی",
+   "kind": "spacing",
+   "expectedTokens": [
+    "لباسشویی"
+   ],
+   "mustNotContain": [
+    "ظرفشویی"
+   ]
+  },
+  {
+   "input": "سامسونگ a 55",
+   "kind": "spacing",
+   "expectedTokens": [
+    "سامسونگ",
+    "a55"
+   ],
+   "mustNotContain": [
+    "a54"
+   ]
+  },
+  {
+   "input": "آیفون13",
+   "kind": "spacing",
+   "expectedTokens": [
+    "آیفون",
+    "13"
+   ],
+   "mustNotContain": [
+    "14"
+   ]
+  },
+  {
+   "input": "s24ultra",
+   "kind": "spacing",
+   "expectedTokens": [
+    "s24",
+    "اولترا|الترا|ultra"
+   ]
+  },
+  {
+   "input": "هدفونبیسیم",
+   "kind": "spacing",
+   "expectedTokens": [
+    "هدفون",
+    "بی سیم|بیسیم"
+   ]
+  },
+  {
+   "input": "سامسونگ A۵۵",
+   "kind": "persian_digits",
+   "expectedTokens": [
+    "سامسونگ",
+    "a55"
+   ],
+   "mustNotContain": [
+    "a54"
+   ]
+  },
+  {
+   "input": "آیفون ۱۵",
+   "kind": "persian_digits",
+   "expectedTokens": [
+    "آیفون",
+    "15"
+   ],
+   "mustNotContain": [
+    "14"
+   ]
+  },
+  {
+   "input": "تلویزیون ۵۵ اینچ",
+   "kind": "persian_digits",
+   "expectedTokens": [
+    "تلویزیون",
+    "55",
+    "اینچ"
+   ]
+  },
+  {
+   "input": "پلی استیشن ۵",
+   "kind": "persian_digits",
+   "expectedTokens": [
+    "پلی استیشن 5|ps5|playstation 5"
+   ]
+  },
+  {
+   "input": "شیائومی ۱۴ تی",
+   "kind": "persian_digits",
+   "expectedTokens": [
+    "شیائومی",
+    "14"
+   ]
+  },
+  {
+   "input": "یخچال ۲۴ فوت",
+   "kind": "persian_digits",
+   "expectedTokens": [
+    "یخچال",
+    "24",
+    "فوت"
+   ]
+  },
+  {
+   "input": "رم ۱۶ گیگ",
+   "kind": "persian_digits",
+   "expectedTokens": [
+    "رم",
+    "16",
+    "گیگ"
+   ]
+  },
+  {
+   "input": "گوشي ردمي نوت ١٣",
+   "kind": "persian_digits",
+   "expectedTokens": [
+    "ردمی|redmi",
+    "نوت|note",
+    "13"
+   ]
+  },
+  {
+   "input": "گوشی سامسونگ گلکسی A55",
+   "kind": "clean",
+   "expectedTokens": [
+    "سامسونگ",
+    "a55"
+   ],
+   "mustNotContain": [
+    "a54"
+   ]
+  },
+  {
+   "input": "لپ تاپ ایسوس",
+   "kind": "clean",
+   "expectedTokens": [
+    "لپ تاپ|لپتاپ",
+    "ایسوس"
+   ]
+  },
+  {
+   "input": "یخچال ساید بای ساید",
+   "kind": "clean",
+   "expectedTokens": [
+    "یخچال",
+    "ساید"
+   ]
+  },
+  {
+   "input": "هدفون بلوتوثی سونی",
+   "kind": "clean",
+   "expectedTokens": [
+    "هدفون",
+    "سونی"
+   ]
+  },
+  {
+   "input": "کنسول پلی استیشن 5",
+   "kind": "clean",
+   "expectedTokens": [
+    "پلی استیشن 5|ps5|playstation 5"
+   ]
+  },
+  {
+   "input": "جاروبرقی بوش",
+   "kind": "clean",
+   "expectedTokens": [
+    "جاروبرقی|جارو برقی",
+    "بوش"
+   ]
+  },
+  {
+   "input": "کفش ورزشی مردانه",
+   "kind": "clean",
+   "expectedTokens": [
+    "کفش",
+    "ورزشی",
+    "مردانه"
+   ],
+   "mustNotContain": [
+    "زنانه"
+   ]
+  },
+  {
+   "input": "فرش ماشینی",
+   "kind": "clean",
+   "expectedTokens": [
+    "فرش",
+    "ماشینی"
+   ]
+  }
+ ]
+}
