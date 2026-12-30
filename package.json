@@ -4,6 +4,9 @@
   "private": true,
   "description": "ارزان‌یاب — Persian price comparison across Iranian online stores (Torob, Digikala, Emalls, Basalam, SnappShop)",
   "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
   "type": "module",
   "scripts": {
     "dev": "next dev",
@@ -14,7 +17,6 @@
   },
   "dependencies": {
     "@fontsource-variable/vazirmatn": "^6.0.1",
-    "cheerio": "^1.0.0",
     "next": "^15.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",

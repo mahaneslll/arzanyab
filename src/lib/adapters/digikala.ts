@@ -1,5 +1,5 @@
 import { ProxyAgent, fetch as ufetch, type Dispatcher } from 'undici';
-import { DEFAULT_HEADERS } from '../http';
+import { DEFAULT_HEADERS, readBodyCapped } from '../http';
 import { SourceBlockedError, type Offer, type SourceAdapter } from '../types';
 
 // Digikala public JSON search API:
@@ -40,7 +40,7 @@ export const defaultDkFetcher: DkFetcher = async (url, { signal, headers }) => {
       dispatcher,
     });
     const setCookie = typeof (r.headers as any).getSetCookie === 'function' ? (r.headers as any).getSetCookie() as string[] : [];
-    return { status: r.status, text: await r.text(), location: r.headers.get('location') ?? undefined, setCookie };
+    return { status: r.status, text: await readBodyCapped(r as any), location: r.headers.get('location') ?? undefined, setCookie };
   } finally {
     clearTimeout(timer);
     signal.removeEventListener('abort', onAbort);
@@ -49,7 +49,8 @@ export const defaultDkFetcher: DkFetcher = async (url, { signal, headers }) => {
 
 function absUrl(uri: unknown): string | undefined {
   if (typeof uri !== 'string' || !uri) return undefined;
-  if (/^https?:\/\//.test(uri)) return uri;
+  if (/^https:\/\//.test(uri)) return uri;
+  if (/^[a-z][a-z0-9+.-]*:/i.test(uri)) return undefined; // non-https scheme (javascript:, data:, http:)
   let path = uri;
   try { path = decodeURI(uri); } catch { /* keep as is */ }
   return WWW + encodeURI(path.startsWith('/') ? path : '/' + path);
@@ -72,7 +73,7 @@ export function parseDigikalaSearch(json: any): Offer[] {
     if (!price || !url || !title) continue;
     const rrp = rialToToman(dv.price?.rrp_price);
     const img = p?.images?.main?.url;
-    const image = Array.isArray(img) ? img.find((u: unknown) => typeof u === 'string' && /^https?:\/\//.test(u)) : typeof img === 'string' ? img : undefined;
+    const image = Array.isArray(img) ? img.find((u: unknown) => typeof u === 'string' && /^https:\/\//.test(u)) : typeof img === 'string' && /^https:\/\//.test(img) ? img : undefined;
     out.push({
       source: SOURCE,
       sourceName: NAME,

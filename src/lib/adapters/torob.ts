@@ -28,7 +28,7 @@ function toInt(v: unknown): number {
 
 function absUrl(u: unknown, base: string): string | undefined {
   if (typeof u !== 'string' || !u) return undefined;
-  try { return new URL(u, base).toString(); } catch { return undefined; }
+  try { const url = new URL(u, base); return url.protocol === 'https:' ? url.toString() : undefined; } catch { return undefined; }
 }
 
 export function parseTorobSearch(raw: unknown): Offer[] {
@@ -51,7 +51,9 @@ export function parseTorobSearch(raw: unknown): Offer[] {
       price,
       url,
       image: absUrl(c.image_url, 'https://image.torob.com'),
-      inStock: true,
+      // stock_status: '' = normal listing, 'کارکرده' = used (still purchasable);
+      // anything signalling unavailable means out of stock.
+      inStock: !/ناموجود|اتمام|out.?of.?stock/i.test(typeof c.stock_status === 'string' ? c.stock_status : ''),
       productKey: key,
     });
   }

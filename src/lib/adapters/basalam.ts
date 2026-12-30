@@ -31,7 +31,7 @@ export function parseBasalam(json: any): Offer[] {
       shopName: vendor.name || undefined,
       shopCity: vendor.owner?.city || undefined,
       url: slug ? `${SITE}/${encodeURIComponent(slug)}/product/${p.id}` : `${SITE}/p/${p.id}`,
-      image: p.photo?.MEDIUM || p.photo?.SMALL || undefined,
+      image: [p.photo?.MEDIUM, p.photo?.SMALL].find((u: unknown) => typeof u === 'string' && /^https:\/\//i.test(u)) as string | undefined,
       inStock: p.IsAvailable !== false && (typeof p.stock !== 'number' || p.stock > 0),
       productKey: String(p.id),
     });

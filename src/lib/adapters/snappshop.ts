@@ -16,6 +16,7 @@ const LOC = 'lat=35.77331&lng=51.418591'; // Tehran, as the web app sends
 const BLOCK = new Set([401, 403, 429, 451, 490]);
 
 let cachedToken: { token: string; at: number } | undefined;
+let tokenInflight: Promise<string> | undefined;
 const TOKEN_TTL = 6 * 60 * 60 * 1000;
 
 function baseHeaders(): Record<string, string> {
@@ -43,6 +44,7 @@ export function parseSnappshop(json: any): Offer[] {
     const price = num(p.discounted_price) ?? list;
     if (!price || !i?.title || !i?.href) continue;
     const href = String(i.href);
+    if (/^[a-z][a-z0-9+.-]*:/i.test(href) && !/^https:\/\//i.test(href)) continue; // https-only offer URLs
     const m = href.match(/\/product\/(?:snp-)?(\d+)/);
     out.push({
       source: 'snappshop',
@@ -51,7 +53,7 @@ export function parseSnappshop(json: any): Offer[] {
       price,
       originalPrice: list && list > price ? list : undefined,
       url: href.startsWith('http') ? href : `${SITE}${href.startsWith('/') ? '' : '/'}${href}`,
-      image: i.image?.src || undefined,
+      image: typeof i.image?.src === 'string' && /^https:\/\//i.test(i.image.src) ? i.image.src : undefined,
       // Search cards carry no stock flag; the site lists purchasable items in search by default.
       inStock: i.is_available !== false,
       productKey: m ? m[1] : (i.id ? String(i.id) : undefined),
@@ -62,6 +64,12 @@ export function parseSnappshop(json: any): Offer[] {
 
 async function guestToken(signal: AbortSignal): Promise<string> {
   if (cachedToken && Date.now() - cachedToken.at < TOKEN_TTL) return cachedToken.token;
+  // dedup concurrent cold-start token fetches
+  tokenInflight ??= fetchGuestToken(signal).finally(() => { tokenInflight = undefined; });
+  return tokenInflight;
+}
+
+async function fetchGuestToken(signal: AbortSignal): Promise<string> {
   const res = await httpGet(`${API}/guest/v2/token?${LOC}`, { signal, headers: baseHeaders() });
   if (BLOCK.has(res.status)) throw new SourceBlockedError('snappshop', res.status);
   if (!res.ok) throw new Error(`snappshop token HTTP ${res.status}`);
@@ -77,12 +85,15 @@ export const snappshopAdapter: SourceAdapter = {
   name: NAME,
   homepage: SITE,
   async search(query, { signal, limit }) {
-    const token = await guestToken(signal);
-    const res = await httpPostJson(`${API}/search/v1?${LOC}`, { render: 4, query }, {
-      signal,
-      headers: { ...baseHeaders(), authorization: `Bearer ${token}` },
-    });
-    if (res.status === 401) cachedToken = undefined;
+    const doSearch = async () => {
+      const token = await guestToken(signal);
+      return httpPostJson(`${API}/search/v1?${LOC}`, { render: 4, query }, {
+        signal,
+        headers: { ...baseHeaders(), authorization: `Bearer ${token}` },
+      });
+    };
+    let res = await doSearch();
+    if (res.status === 401) { cachedToken = undefined; res = await doSearch(); } // stale token: refresh + retry once
     if (BLOCK.has(res.status)) throw new SourceBlockedError('snappshop', res.status);
     if (!res.ok) throw new Error(`snappshop HTTP ${res.status}`);
     let json: unknown;
@@ -94,4 +105,4 @@ export const snappshopAdapter: SourceAdapter = {
 };
 
 /** test helper */
-export function _resetSnappshopToken() { cachedToken = undefined; }
+export function _resetSnappshopToken() { cachedToken = undefined; tokenInflight = undefined; }

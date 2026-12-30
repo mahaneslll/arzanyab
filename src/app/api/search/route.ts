@@ -42,7 +42,12 @@ function perRequest(q: string, eq: ExpandedQuery, exact: boolean) {
   return { query: q, correctedQuery: corrected, didYouMean: exact ? undefined : eq.didYouMean, exact };
 }
 
+// Only trust x-forwarded-for / x-real-ip when TRUST_PROXY=1, i.e. the app sits behind a
+// reverse proxy (nginx/Caddy/Cloudflare…) that sets/strips these headers itself. Otherwise
+// anyone could rotate the header and bypass the per-IP rate limit.
+const TRUST_PROXY = process.env.TRUST_PROXY === '1' || process.env.TRUST_PROXY === 'true';
 function clientIp(req: NextRequest) {
+  if (!TRUST_PROXY) return 'local';
   return req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || req.headers.get('x-real-ip') || 'local';
 }
 

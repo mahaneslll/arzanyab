@@ -169,13 +169,17 @@ export async function aggregate(query: string | ExpandedQuery, opts: AggregateOp
       const cause = e.cause;
       const status: SourceStatus = cause instanceof TimeoutError ? 'timeout'
         : cause instanceof SourceBlockedError ? 'blocked' : 'error';
-      const message = status === 'timeout' ? `timed out after ${budget}ms` : cause instanceof Error ? cause.message : String(cause);
+      // generic client-facing message; upstream detail stays server-side
+      if (status !== 'timeout') console.error(`[aggregate] ${a.id} ${status}:`, cause instanceof Error ? cause.message : cause);
+      const message = status === 'timeout' ? 'timed out' : status === 'blocked' ? 'source blocked the request' : 'source error';
       sources.push({ id: a.id, name: a.name, status, count: 0, ms: e.ms ?? 0, message });
     }
   });
 
-  // 1. sanity
-  all = all.filter(o => o && Number.isFinite(o.price) && o.price > 0 && typeof o.url === 'string' && o.url.length > 0);
+  // 1. sanity: valid price + https-only offer URL; drop non-https images
+  const isHttps = (u: unknown): u is string => typeof u === 'string' && /^https:\/\//i.test(u);
+  all = all.filter(o => o && Number.isFinite(o.price) && o.price > 0 && isHttps(o.url))
+    .map(o => (o.image && !isHttps(o.image) ? { ...o, image: undefined } : o));
   // 2. relevance (fuzzy, weighted; see query/match.ts)
   const score = new Map<Offer, number>();
   for (const o of all) score.set(o, scoreTitle(eq, o.title ?? ''));

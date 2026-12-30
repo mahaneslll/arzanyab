@@ -11,7 +11,7 @@
 
 ## ویژگی‌ها
 
-- جستجوی هم‌زمان در **ترب، دیجی‌کالا، ایمالز، باسلام و اسنپ‌شاپ**
+- جستجوی هم‌زمان در **ترب، دیجی‌کالا، باسلام و اسنپ‌شاپ** (ایمالز به‌خاطر robots.txt/شرایط استفاده فعلاً غیرفعال است؛ آداپتورش در کد هست ولی درخواستی نمی‌فرستد)
 - نمایش **ارزان‌ترین پیشنهاد موجود** و **بهترین فروشگاه‌ها** (بر اساس قیمت، امتیاز، موجودی و تعداد پیشنهاد)
 - رابط فارسی و راست‌به‌چپ، با متن درشت و ساده
 - یکسان‌سازی متن فارسی (ي/ی، ك/ک، نیم‌فاصله، ارقام فارسی و عربی) برای تطبیق بهتر
@@ -142,7 +142,7 @@ One search box, large text, and the cheapest offer at the top — designed to be
 
 ## Features
 
-- Parallel search across **Torob, Digikala, Emalls, Basalam and SnappShop**
+- Parallel search across **Torob, Digikala, Basalam and SnappShop** (Emalls is currently disabled for robots.txt/ToS reasons; its adapter stays in the code but makes no requests)
 - Shows the **cheapest in-stock offer** and **best stores** (scored by price, rating, stock and offer count)
 - Persian RTL UI with large, simple typography
 - Persian text normalization (ي→ی, ك→ک, ZWNJ, Persian/Arabic digits) for matching
@@ -245,3 +245,6 @@ Iranian shops typically block **non-Iranian IPs** (Torob serves a bot page, Snap
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+> **Rate limiting / `TRUST_PROXY`:** `x-forwarded-for` is only trusted when `TRUST_PROXY=1` — set it only behind a reverse proxy (nginx/Caddy/Cloudflare) that sets the header itself; otherwise clients could spoof it to bypass the per-IP limit.

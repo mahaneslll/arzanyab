@@ -5,7 +5,7 @@ import './globals.css';
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'),
   title: 'ارزان‌یاب | ارزان‌ترین قیمت از فروشگاه‌های ایرانی',
-  description: 'اسم کالا را بنویسید؛ ارزان‌یاب قیمت را در ترب، دیجی‌کالا، ایمالز، باسلام و اسنپ‌شاپ می‌گردد و ارزان‌ترین را نشان می‌دهد.',
+  description: 'اسم کالا را بنویسید؛ ارزان‌یاب قیمت را در ترب، دیجی‌کالا، باسلام و اسنپ‌شاپ می‌گردد و ارزان‌ترین را نشان می‌دهد.',
   applicationName: 'ارزان‌یاب',
   icons: { icon: '/icon.svg', apple: '/icon-192.png' },
   openGraph: {

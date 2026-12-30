@@ -4,7 +4,7 @@ const nextConfig: NextConfig = {
   output: 'standalone',
   reactStrictMode: true,
   poweredByHeader: false,
-  serverExternalPackages: ['undici', 'cheerio'],
+  serverExternalPackages: ['undici'],
 };
 
 export default nextConfig;

@@ -163,7 +163,7 @@ export function SearchApp() {
           {!hasQuery && (
             <>
               <h1 className="intro__h">ارزان‌ترین قیمت را پیدا کنید</h1>
-              <p className="intro__p">یک بار بنویسید؛ ما قیمت را در ترب، دیجی‌کالا، ایمالز، باسلام و اسنپ‌شاپ می‌گردیم.</p>
+              <p className="intro__p">یک بار بنویسید؛ ما قیمت را در ترب، دیجی‌کالا، باسلام و اسنپ‌شاپ می‌گردیم. (ایمالز فعلاً غیرفعال است.)</p>
             </>
           )}
           {hasQuery && <h1 className="sr-only">نتیجه جستجوی {didYouMean || state.q}</h1>}

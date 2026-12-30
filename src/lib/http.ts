@@ -12,13 +12,29 @@ export const DEFAULT_HEADERS: Record<string, string> = {
   accept: 'application/json, text/html;q=0.9, */*;q=0.8',
 };
 
+/** Max upstream body size (bytes). A hostile/broken upstream must not OOM the instance. */
+export const MAX_BODY_BYTES = 5 * 1024 * 1024;
+
+/** Read a response body as text, aborting once it exceeds `maxBytes`. */
+export async function readBodyCapped(res: { body: AsyncIterable<Uint8Array> | null; text(): Promise<string> }, maxBytes = MAX_BODY_BYTES): Promise<string> {
+  if (!res.body) return res.text();
+  const chunks: Uint8Array[] = [];
+  let total = 0;
+  for await (const chunk of res.body) {
+    total += chunk.byteLength;
+    if (total > maxBytes) throw new Error(`upstream response too large (> ${maxBytes} bytes)`);
+    chunks.push(chunk);
+  }
+  return Buffer.concat(chunks).toString('utf8');
+}
+
 export async function httpGet(url: string, opts: { signal?: AbortSignal; headers?: Record<string, string>; timeoutMs?: number } = {}) {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), opts.timeoutMs ?? 8000);
   opts.signal?.addEventListener('abort', () => ctrl.abort());
   try {
     const res = await ufetch(url, { headers: { ...DEFAULT_HEADERS, ...opts.headers }, signal: ctrl.signal, dispatcher, redirect: 'follow' });
-    const text = await res.text();
+    const text = await readBodyCapped(res as any);
     return { status: res.status, ok: res.ok, text, headers: res.headers };
   } finally { clearTimeout(t); }
 }
@@ -29,7 +45,7 @@ export async function httpPostJson(url: string, body: unknown, opts: { signal?: 
   opts.signal?.addEventListener('abort', () => ctrl.abort());
   try {
     const res = await ufetch(url, { method: 'POST', body: JSON.stringify(body), headers: { ...DEFAULT_HEADERS, 'content-type': 'application/json', ...opts.headers }, signal: ctrl.signal, dispatcher });
-    const text = await res.text();
+    const text = await readBodyCapped(res as any);
     return { status: res.status, ok: res.ok, text, headers: res.headers };
   } finally { clearTimeout(t); }
 }
